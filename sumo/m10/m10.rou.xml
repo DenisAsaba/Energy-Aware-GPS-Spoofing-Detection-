@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<routes>
+  <vType id="m10_ev" vClass="passenger" accel="2.0" decel="4.5" maxSpeed="13.89" length="5.0" mass="1500" sigma="0" speedDev="0" emissionClass="Energy/unknown">
+    <param key="has.battery.device" value="true" />
+    <param key="device.battery.capacity" value="50000" />
+    <param key="device.battery.maximumChargeRate" value="100000" />
+    <param key="frontSurfaceArea" value="2.2" />
+    <param key="airDragCoefficient" value="0.29" />
+    <param key="rotatingMass" value="0.01" />
+    <param key="radialDragCoefficient" value="0.5" />
+    <param key="rollDragCoefficient" value="0.01" />
+    <param key="constantPowerIntake" value="100" />
+  </vType>
+  <route id="m10_route_01" edges="origin_approach n0_2__n1_2 n1_2__n2_2 n2_2__n3_2 n3_2__n4_2 destination_exit" />
+  <route id="m10_route_02" edges="origin_approach n0_2__n1_2 n1_2__n2_2 n2_2__n3_2 n3_2__n3_3 n3_3__n4_3 n4_3__n4_2 destination_exit" />
+  <route id="m10_route_03" edges="origin_approach n0_2__n1_2 n1_2__n2_2 n2_2__n3_2 n3_2__n3_1 n3_1__n4_1 n4_1__n4_2 destination_exit" />
+  <route id="m10_route_04" edges="origin_approach n0_2__n1_2 n1_2__n2_2 n2_2__n2_3 n2_3__n3_3 n3_3__n4_3 n4_3__n4_2 destination_exit" />
+  <route id="m10_route_05" edges="origin_approach n0_2__n1_2 n1_2__n2_2 n2_2__n3_2 n3_2__n3_3 n3_3__n3_4 n3_4__n4_4 n4_4__n4_3 n4_3__n4_2 destination_exit" />
+  <route id="m10_route_06" edges="origin_approach n0_2__n1_2 n1_2__n2_2 n2_2__n3_2 n3_2__n3_1 n3_1__n3_0 n3_0__n4_0 n4_0__n4_1 n4_1__n4_2 destination_exit" />
+  <route id="m10_route_07" edges="origin_approach n0_2__n1_2 n1_2__n2_2 n2_2__n2_3 n2_3__n3_3 n3_3__n3_4 n3_4__n4_4 n4_4__n4_3 n4_3__n4_2 destination_exit" />
+  <route id="m10_route_08" edges="origin_approach n0_2__n1_2 n1_2__n2_2 n2_2__n3_2 n3_2__n3_3 n3_3__n2_3 n2_3__n2_4 n2_4__n3_4 n3_4__n4_4 n4_4__n4_3 n4_3__n4_2 destination_exit" />
+  <route id="m10_route_09" edges="origin_approach n0_2__n1_2 n1_2__n2_2 n2_2__n3_2 n3_2__n3_1 n3_1__n2_1 n2_1__n2_0 n2_0__n3_0 n3_0__n4_0 n4_0__n4_1 n4_1__n4_2 destination_exit" />
+  <route id="m10_route_10" edges="origin_approach n0_2__n1_2 n1_2__n2_2 n2_2__n2_3 n2_3__n3_3 n3_3__n3_2 n3_2__n3_1 n3_1__n3_0 n3_0__n4_0 n4_0__n4_1 n4_1__n4_2 destination_exit" />
+  <vehicle id="m10_ev_001" type="m10_ev" route="m10_route_01" depart="0" departPos="0" arrivalPos="max">
+    <param key="device.battery.chargeLevel" value="25000" />
+  </vehicle>
+</routes>

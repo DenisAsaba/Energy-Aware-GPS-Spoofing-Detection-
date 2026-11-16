@@ -18,3 +18,9 @@ results/metrics/*
 !**/.gitkeep
 /reports/m6/*
 !/reports/m6/.gitkeep
+
+/reports/m7/
+/reports/m10/
+__pycache__/
+.pytest_cache/
+*.pyc

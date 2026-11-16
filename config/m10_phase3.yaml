@@ -1,0 +1,15 @@
+# Offline observation generation only: no simulator or detector is started.
+source_phase2_run: reports/m10/phase2/m10_phase2_smoke_20261114_002
+step_s: 1.0
+gps_noise_std_m_per_axis: 3.0
+gps_seed_base: 10300
+attack_seed_base: 10400
+artifact_threshold_mps: 40.0
+map_tolerance_m: 0.000001
+map_corridor_lanes: [n0_3__n1_3_0, n1_3__n2_3_0, n2_3__n3_3_0, n3_3__n4_3_0]
+conditions:
+  normal: {onset_s: 0, duration_s: 0}
+  offset: {onset_s: 60, duration_s: 60, magnitude_m: 60, direction_deg: 90}
+  jump: {onset_s: 90, duration_s: 5, magnitude_m: 120, direction_deg: 0}
+  drift: {onset_s: 60, duration_s: 60, rate_mps: 1, max_displacement_m: 60, direction_deg: 90}
+  map_valid: {onset_s: 60, duration_s: 60, start_offset_min_m: 40, start_offset_max_m: 80}

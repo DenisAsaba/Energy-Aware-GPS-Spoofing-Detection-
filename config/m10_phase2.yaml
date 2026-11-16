@@ -1,0 +1,9 @@
+# M10 Phase 2 smoke only; unchanged Phase 1 EV, roads and signal programs.
+simulation_seed: 10001
+step_s: 1.0
+end_s: 2400
+demand_window_s: 600
+profiles:
+  no_traffic: {vehicles_per_hour: 0, traffic_seed: 10200}
+  light: {vehicles_per_hour: 480, traffic_seed: 10201}
+  heavy: {vehicles_per_hour: 2400, traffic_seed: 10202}

@@ -1,0 +1,274 @@
+[
+  {
+    "route_id": "m10_route_01",
+    "category": "short",
+    "grid_edge_count": 4,
+    "nodes": [
+      "n0_2",
+      "n1_2",
+      "n2_2",
+      "n3_2",
+      "n4_2"
+    ],
+    "edges": [
+      "origin_approach",
+      "n0_2__n1_2",
+      "n1_2__n2_2",
+      "n2_2__n3_2",
+      "n3_2__n4_2",
+      "destination_exit"
+    ]
+  },
+  {
+    "route_id": "m10_route_02",
+    "category": "medium",
+    "grid_edge_count": 6,
+    "nodes": [
+      "n0_2",
+      "n1_2",
+      "n2_2",
+      "n3_2",
+      "n3_3",
+      "n4_3",
+      "n4_2"
+    ],
+    "edges": [
+      "origin_approach",
+      "n0_2__n1_2",
+      "n1_2__n2_2",
+      "n2_2__n3_2",
+      "n3_2__n3_3",
+      "n3_3__n4_3",
+      "n4_3__n4_2",
+      "destination_exit"
+    ]
+  },
+  {
+    "route_id": "m10_route_03",
+    "category": "medium",
+    "grid_edge_count": 6,
+    "nodes": [
+      "n0_2",
+      "n1_2",
+      "n2_2",
+      "n3_2",
+      "n3_1",
+      "n4_1",
+      "n4_2"
+    ],
+    "edges": [
+      "origin_approach",
+      "n0_2__n1_2",
+      "n1_2__n2_2",
+      "n2_2__n3_2",
+      "n3_2__n3_1",
+      "n3_1__n4_1",
+      "n4_1__n4_2",
+      "destination_exit"
+    ]
+  },
+  {
+    "route_id": "m10_route_04",
+    "category": "medium",
+    "grid_edge_count": 6,
+    "nodes": [
+      "n0_2",
+      "n1_2",
+      "n2_2",
+      "n2_3",
+      "n3_3",
+      "n4_3",
+      "n4_2"
+    ],
+    "edges": [
+      "origin_approach",
+      "n0_2__n1_2",
+      "n1_2__n2_2",
+      "n2_2__n2_3",
+      "n2_3__n3_3",
+      "n3_3__n4_3",
+      "n4_3__n4_2",
+      "destination_exit"
+    ]
+  },
+  {
+    "route_id": "m10_route_05",
+    "category": "long",
+    "grid_edge_count": 8,
+    "nodes": [
+      "n0_2",
+      "n1_2",
+      "n2_2",
+      "n3_2",
+      "n3_3",
+      "n3_4",
+      "n4_4",
+      "n4_3",
+      "n4_2"
+    ],
+    "edges": [
+      "origin_approach",
+      "n0_2__n1_2",
+      "n1_2__n2_2",
+      "n2_2__n3_2",
+      "n3_2__n3_3",
+      "n3_3__n3_4",
+      "n3_4__n4_4",
+      "n4_4__n4_3",
+      "n4_3__n4_2",
+      "destination_exit"
+    ]
+  },
+  {
+    "route_id": "m10_route_06",
+    "category": "long",
+    "grid_edge_count": 8,
+    "nodes": [
+      "n0_2",
+      "n1_2",
+      "n2_2",
+      "n3_2",
+      "n3_1",
+      "n3_0",
+      "n4_0",
+      "n4_1",
+      "n4_2"
+    ],
+    "edges": [
+      "origin_approach",
+      "n0_2__n1_2",
+      "n1_2__n2_2",
+      "n2_2__n3_2",
+      "n3_2__n3_1",
+      "n3_1__n3_0",
+      "n3_0__n4_0",
+      "n4_0__n4_1",
+      "n4_1__n4_2",
+      "destination_exit"
+    ]
+  },
+  {
+    "route_id": "m10_route_07",
+    "category": "long",
+    "grid_edge_count": 8,
+    "nodes": [
+      "n0_2",
+      "n1_2",
+      "n2_2",
+      "n2_3",
+      "n3_3",
+      "n3_4",
+      "n4_4",
+      "n4_3",
+      "n4_2"
+    ],
+    "edges": [
+      "origin_approach",
+      "n0_2__n1_2",
+      "n1_2__n2_2",
+      "n2_2__n2_3",
+      "n2_3__n3_3",
+      "n3_3__n3_4",
+      "n3_4__n4_4",
+      "n4_4__n4_3",
+      "n4_3__n4_2",
+      "destination_exit"
+    ]
+  },
+  {
+    "route_id": "m10_route_08",
+    "category": "long",
+    "grid_edge_count": 10,
+    "nodes": [
+      "n0_2",
+      "n1_2",
+      "n2_2",
+      "n3_2",
+      "n3_3",
+      "n2_3",
+      "n2_4",
+      "n3_4",
+      "n4_4",
+      "n4_3",
+      "n4_2"
+    ],
+    "edges": [
+      "origin_approach",
+      "n0_2__n1_2",
+      "n1_2__n2_2",
+      "n2_2__n3_2",
+      "n3_2__n3_3",
+      "n3_3__n2_3",
+      "n2_3__n2_4",
+      "n2_4__n3_4",
+      "n3_4__n4_4",
+      "n4_4__n4_3",
+      "n4_3__n4_2",
+      "destination_exit"
+    ]
+  },
+  {
+    "route_id": "m10_route_09",
+    "category": "long",
+    "grid_edge_count": 10,
+    "nodes": [
+      "n0_2",
+      "n1_2",
+      "n2_2",
+      "n3_2",
+      "n3_1",
+      "n2_1",
+      "n2_0",
+      "n3_0",
+      "n4_0",
+      "n4_1",
+      "n4_2"
+    ],
+    "edges": [
+      "origin_approach",
+      "n0_2__n1_2",
+      "n1_2__n2_2",
+      "n2_2__n3_2",
+      "n3_2__n3_1",
+      "n3_1__n2_1",
+      "n2_1__n2_0",
+      "n2_0__n3_0",
+      "n3_0__n4_0",
+      "n4_0__n4_1",
+      "n4_1__n4_2",
+      "destination_exit"
+    ]
+  },
+  {
+    "route_id": "m10_route_10",
+    "category": "long",
+    "grid_edge_count": 10,
+    "nodes": [
+      "n0_2",
+      "n1_2",
+      "n2_2",
+      "n2_3",
+      "n3_3",
+      "n3_2",
+      "n3_1",
+      "n3_0",
+      "n4_0",
+      "n4_1",
+      "n4_2"
+    ],
+    "edges": [
+      "origin_approach",
+      "n0_2__n1_2",
+      "n1_2__n2_2",
+      "n2_2__n2_3",
+      "n2_3__n3_3",
+      "n3_3__n3_2",
+      "n3_2__n3_1",
+      "n3_1__n3_0",
+      "n3_0__n4_0",
+      "n4_0__n4_1",
+      "n4_1__n4_2",
+      "destination_exit"
+    ]
+  }
+]

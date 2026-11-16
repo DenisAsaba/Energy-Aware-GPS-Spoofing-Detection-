@@ -1,0 +1,22 @@
+{
+  "argv": [
+    "C:\\Program Files (x86)\\SUMO\\bin\\netconvert.EXE",
+    "--node-files",
+    "C:\\Users\\Rolly\\Downloads\\ev-gps-agent-starter (1)\\ev-gps-agent-starter\\Energy-Aware-GPS-Spoofing-Detection-\\sumo\\m10\\m10.nod.xml",
+    "--edge-files",
+    "C:\\Users\\Rolly\\Downloads\\ev-gps-agent-starter (1)\\ev-gps-agent-starter\\Energy-Aware-GPS-Spoofing-Detection-\\sumo\\m10\\m10.edg.xml",
+    "--output-file",
+    "C:\\Users\\Rolly\\Downloads\\ev-gps-agent-starter (1)\\ev-gps-agent-starter\\Energy-Aware-GPS-Spoofing-Detection-\\sumo\\m10\\m10.net.xml",
+    "--no-turnarounds",
+    "true",
+    "--tls.default-type",
+    "static",
+    "--tls.green.time",
+    "25",
+    "--tls.yellow.time",
+    "3"
+  ],
+  "stdout": "Success.\n",
+  "stderr": "",
+  "returncode": 0
+}

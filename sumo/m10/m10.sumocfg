@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<configuration>
+  <input>
+    <net-file value="m10.net.xml" />
+    <route-files value="m10.rou.xml" />
+  </input>
+  <time>
+    <begin value="0" />
+    <end value="1800" />
+    <step-length value="1.0" />
+  </time>
+</configuration>

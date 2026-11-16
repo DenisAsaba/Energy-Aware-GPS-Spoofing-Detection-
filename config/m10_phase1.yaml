@@ -1,0 +1,9 @@
+# Independent Phase 1 normal trips only. SUMO local metric coordinates.
+block_m: 400
+horizontal_speed_mps: 13.89
+vertical_speed_mps: 11.11
+signals: [n1_2, n2_2, n3_2, n2_1, n2_3]
+signal_green_s: 25
+step_s: 1.0
+end_s: 1800
+seed: 10001
