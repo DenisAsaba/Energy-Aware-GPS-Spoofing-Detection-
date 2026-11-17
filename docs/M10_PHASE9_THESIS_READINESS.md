@@ -1,17 +1,17 @@
-# M10 Phase 9 — Master's thesis readiness
+# M10 Phase 9 â€” Master's thesis readiness
 
 ## Recommendation
 
 **Conditionally ready for a cautious results/methods update; not ready to support
-the current title if it claims “Multi-Sensor Fusion.”** The saved M10 work
+the current title if it claims â€œMulti-Sensor Fusion.â€** The saved M10 work
 supports a bounded, simulation-only study of GPS-derived spoofing anomalies,
 route choice and controller protection response. It does not demonstrate
 physical multi-sensor fusion, a general energy-saving routing policy, or
 complete-trip battery energy. Do not copy the four composite matches as four
 detector-caused successes.
 
-Before updating the Master's report, either remove/reframe “Multi-Sensor
-Fusion” or perform new, explicitly approved research with independent physical
+Before updating the Master's report, either remove/reframe â€œMulti-Sensor
+Fusionâ€ or perform new, explicitly approved research with independent physical
 sensor modalities and a valid fusion design. Phase 9 does not modify the
 existing report files. The claim-level disposition is in
 [M10_PHASE9_CLAIM_EVIDENCE_MATRIX.md](./M10_PHASE9_CLAIM_EVIDENCE_MATRIX.md).
@@ -72,7 +72,7 @@ sample; the other relevant phases have a 1 s last-sample-to-arrival gap.
 >
 > Net energy is the sum of emitted EV battery increments, with consumed and
 > regenerated energy reported separately. No missing arrival-timestep battery
-> state was imputed. For Phases 2–8, the final emitted EV battery sample is
+> state was imputed. For Phases 2â€“8, the final emitted EV battery sample is
 > one simulation second before tripinfo arrival. Accordingly, results are
 > described as emitted-state energy and not exact complete-trip energy.
 
@@ -106,7 +106,7 @@ sample; the other relevant phases have a 1 s last-sample-to-arrival gap.
 > The Phase 8 fixed-observation ablation changed the executed route in all
 > four preserved attack cases when detector-driven protection was enabled
 > rather than disabled. Enabled-minus-disabled emitted net-energy differences
-> were −55.32 Wh for light-jump M8 and −65.76 Wh for each of heavy-drift M8,
+> were âˆ’55.32 Wh for light-jump M8 and âˆ’65.76 Wh for each of heavy-drift M8,
 > heavy-map-valid M5, and heavy-map-valid M8. Four normal-GPS paired controls
 > had no route or emitted-energy difference. Two eligible scheduled-hold
 > controls reproduced the enabled result exactly. These results identify a
@@ -185,6 +185,19 @@ that calls the system **GPS-only anomaly detection with simulation-based
 energy-aware routing and protection-response ablation**. The report should
 state zero demonstrated Phase 5 test savings, nonzero detector false-positive
 rates, Phase 6/7 attribution limits, Phase 8 fixed-observation scope, and the
-1 s battery limitation. The project is **not ready to claim “Multi-Sensor
-Fusion” or detector-caused mitigation in all four cases** without additional
+1 s battery limitation. The project is **not ready to claim â€œMulti-Sensor
+Fusionâ€ or detector-caused mitigation in all four cases** without additional
 evidence or revised wording.
+
+## Preservation Verification and Cache Exclusion
+
+The M10 Phase 9 preservation baseline recorded 16,548 files, including 69 temporary Python and pytest cache entries.
+
+The verification code was updated to exclude `__pycache__` directories, `.pytest_cache` directories, and `.pyc` files from both the original baseline comparison and the current workspace inventory.
+
+The original preservation manifest was not modified. SHA-256 integrity checks remain active for non-cache files, along with checks for unexpected project files.
+
+**Validation results:**
+- Phase 9: 6 tests passed.
+- Complete M10 test suite: 87 passed, 0 skipped, 0 failed.
+- All 10 previously skipped integration tests passed using existing measured experimental results.

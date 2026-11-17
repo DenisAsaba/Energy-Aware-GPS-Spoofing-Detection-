@@ -158,3 +158,13 @@
 
 ## Rules
 Move only to the next incomplete milestone. Keep this file current after every agent session and mark anything not tested as unverified.
+
+## M10 Phase 7 scientific audit (2026-11-16)
+- [x] Inspect the interrupted Phase 7 code, tests, reports, and saved outputs before continuing; preserve all Phase 6 match records.
+- [x] Independently re-parse all 148 smoke/final trips and cross-check 112 paired comparisons, 56 protected comparisons, 18 normal-protection costs, detector/protection state, legal route decisions, and battery accounting.
+- [x] Verify the four original composite mitigation matches without asserting that all four were detector-caused.
+- [x] Distinguish attack-only alert evidence (three cases) from protection activation, route prevention, composite outcome, and causal attribution; record the heavy-drift and light-jump normal-control findings.
+- [x] Confirm all 15 saved whole-trip reproducibility checks are complete (17 comparable files each, no mismatches); no SUMO experiment rerun was needed.
+- [x] Run the focused Phase 7 suite: 14 tests passed, 0 failed.
+- [x] Complete the Phase 7 scientific audit and SESSION_REPORT; leave the Master's report and all M0–M9/M10 Phase 1–6 files unchanged.
+- [x] Stop at Phase 7; detector-caused attribution remains unresolved pending an explicit detector-response ablation.
