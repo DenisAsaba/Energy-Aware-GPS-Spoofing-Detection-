@@ -1,0 +1,24 @@
+# Normal GPS only. Freeze decision settings before opening any evaluation trips.
+step_s: 1.0
+end_s: 2400
+ev_depart_s: 120
+demand_window_s: 600
+gps_std_m: 3.0
+traffic_seed_base: 51100
+gps_seed_base: 51200
+splits:
+  training: [51001]
+  validation: [51002]
+  test: [51003, 51004]
+profiles:
+  no_traffic: 0
+  light: 480
+  heavy: 2400
+decision_radius_m: 30.0
+max_map_distance_m: 25.0
+speed_floor_mps: 2.0
+queue_headway_s: 2.0
+mean_signal_delay_s: 14.0
+features: [remaining_km, aero_km, signal_count, travel_hours]
+fit: nonnegative_least_squares_active_subset_enumeration
+policies: [shortest_distance, energy_aware]

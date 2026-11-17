@@ -1,0 +1,9 @@
+# Transfer evaluation only. No fitting or selection on M10 data.
+source_phase3_run: reports/m10/phase3/m10_phase3_validation_20261115_001
+frozen_detector_config: config/m8_stage2b.yaml
+calibration_report: reports/m8/stage2a/m8_stage2a_repro_04/calibration.json
+selection_report: reports/m8/stage2a/m8_stage2a_repro_04/validation_selection.json
+step_s: 1.0
+boundary_guard_s: 12.0
+intersection_radius_m: 20.0
+stop_speed_mps: 0.1

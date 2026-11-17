@@ -1,0 +1,28 @@
+# Frozen before smoke. No outcome-driven severity/timing/threshold changes.
+source_phase5_run: reports/m10/phase5/m10_phase5_normal_20261115_001
+phase5_settings: config/m10_phase5.yaml
+attack_settings: config/m10_phase3.yaml
+detector_settings: config/m10_phase4.yaml
+response_clean_eligible_fixes: 5
+attack_clock: live_time_minus_scheduled_depart_minus_step
+traffic_seed_base: 62100
+gps_seed_base: 62200
+attack_seed_base: 62300
+families: [fixed_shortest, unprotected_energy, protected_M5, protected_M8]
+smoke:
+  seeds: [62001]
+  conditions_by_profile:
+    no_traffic: [normal, offset, jump]
+    light: [normal, drift]
+    heavy: [normal, map_valid]
+final:
+  seeds: [62003, 62004]
+  conditions: [normal, offset, jump, drift, map_valid]
+  profiles: [no_traffic, light, heavy]
+  planned_trips: 120
+smoke_gate: completed_unprotected_requested_route_identity_or_executed_edge_difference
+reproduction:
+  cases:
+    - {stage: smoke, seed: 62001, profile: no_traffic, condition: offset, family: protected_M5}
+    - {stage: smoke, seed: 62001, profile: heavy, condition: map_valid, family: protected_M8}
+    - {stage: smoke, seed: 62001, profile: light, condition: normal, family: unprotected_energy}

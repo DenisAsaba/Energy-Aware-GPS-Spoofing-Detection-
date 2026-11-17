@@ -1,0 +1,33 @@
+run_id: m10_phase8_detector_ablation_20261116_002
+phase6_config: config/m10_phase6.yaml
+phase6_run: reports/m10/phase6/m10_phase6_bounded_20261116_001_final
+phase7_audit: reports/m10/phase7/m10_phase7_audit_20261116_001
+smoke_case: 62004_light_jump_protected_M8
+matches:
+  - 62004_light_jump_protected_M8
+  - 62004_heavy_drift_protected_M8
+  - 62004_heavy_map_valid_protected_M5
+  - 62004_heavy_map_valid_protected_M8
+attack_arms:
+  - attack_detector_enabled
+  - attack_detector_disabled
+  - attack_scheduled_hold
+normal_arms:
+  - normal_detector_enabled
+  - normal_detector_disabled
+smoke_repeat_arm: attack_detector_enabled
+frozen_interventions:
+  protection_clean_eligible_fixes: 5
+  detector_thresholds: phase6_snapshot
+  candidate_scoring_and_route_map: phase6_snapshots
+  traffic_and_initial_conditions: phase6_matched_sources
+  attack_observations: matched_unprotected_attack_gps_replay
+  normal_observations: matched_unprotected_normal_gps_replay
+  scheduled_hold_timeline: original_phase6_protected_protection_trace
+  energy_endpoint: emitted_battery_samples_only
+  terminal_battery_gap_s: 1
+interpretation:
+  fixed_observation_replay: true
+  post_divergence_observations_may_not_follow_counterfactual_truth: true
+  scheduled_hold_is_non_deployable: true
+  detector_alert_alone_is_not_mitigation: true
