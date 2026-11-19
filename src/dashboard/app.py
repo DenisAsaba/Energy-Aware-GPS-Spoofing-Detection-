@@ -90,7 +90,31 @@ def main() -> None:
 
     st.subheader("Raw telemetry")
     st.dataframe(frame, width="stretch", hide_index=True)
+    show_m10_results()
+def show_m10_results():
+    st.header("M10 GPS Spoofing Detection & Protection")
 
+    result_file = (
+        ROOT / "reports" / "m10" / "phase6"
+        / "m10_gui_direct_07" / "summary.json"
+    )
 
+    if not result_file.exists():
+        st.warning("M10 results not found.")
+        return
+
+    import json
+
+    with open(result_file, encoding="utf-8") as f:
+        results = json.load(f)
+
+    a, b, c = st.columns(3)
+
+    a.metric("M8 Detection Alerts",
+             results["detectors"]["M8"]["alert_samples"])
+    b.metric("Protection Activations",
+             results["protection_activations"])
+    c.metric("Protected Samples",
+             results["protected_samples"])
 if __name__ == "__main__":
     main()
