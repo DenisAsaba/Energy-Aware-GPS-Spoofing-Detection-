@@ -1,0 +1,11 @@
+case_id,comparison,route_changed,delta_net_wh,arrival_left_s,arrival_right_s
+62004_light_jump_protected_M8,attack_enabled_vs_disabled,True,-55.32358091199998,358.0,412.0
+62004_light_jump_protected_M8,normal_enabled_vs_disabled_false_alarm_cost,False,0.0,358.0,358.0
+62004_heavy_drift_protected_M8,attack_enabled_vs_disabled,True,-65.76091193779999,371.0,440.0
+62004_heavy_drift_protected_M8,normal_enabled_vs_disabled_false_alarm_cost,False,0.0,371.0,371.0
+62004_heavy_drift_protected_M8,attack_enabled_vs_schedule,False,0.0,371.0,371.0
+62004_heavy_map_valid_protected_M5,attack_enabled_vs_disabled,True,-65.76091193779999,371.0,440.0
+62004_heavy_map_valid_protected_M5,normal_enabled_vs_disabled_false_alarm_cost,False,0.0,371.0,371.0
+62004_heavy_map_valid_protected_M8,attack_enabled_vs_disabled,True,-65.76091193779999,371.0,440.0
+62004_heavy_map_valid_protected_M8,normal_enabled_vs_disabled_false_alarm_cost,False,0.0,371.0,371.0
+62004_heavy_map_valid_protected_M8,attack_enabled_vs_schedule,False,0.0,371.0,371.0

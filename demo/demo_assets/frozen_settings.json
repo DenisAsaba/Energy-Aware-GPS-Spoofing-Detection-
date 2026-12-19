@@ -1,0 +1,43 @@
+{
+  "settings": {
+    "rolling_speed_window": 4,
+    "m8_thresholds": {
+      "max_speed_mps": 21.143275132946187,
+      "max_speed_change_mps": 17.433801896153664,
+      "max_heading_change_deg": 170.59814632079238,
+      "max_abs_acceleration_mps2": 17.433801896153664,
+      "max_speed_consistency_mps": 6.833179913102611
+    },
+    "m8_persistence": {
+      "trigger_count": 2,
+      "trigger_window": 5,
+      "clear_after_clean_fixes": 3
+    },
+    "m5_thresholds": {
+      "max_speed_mps": 21.143275132946187,
+      "max_speed_change_mps": 17.433801896153664,
+      "max_heading_change_deg": 170.59814632079238
+    },
+    "frozen_source_run": "m8_stage2a_repro_04",
+    "calibration_trip_seeds": [
+      2101,
+      2102,
+      2103,
+      2104,
+      2105,
+      2106
+    ]
+  },
+  "source_hashes": {
+    "config/m8_stage2b.yaml": "24a21860864b60c96a9a73b1a029c9a457cb052506468e35fd2fa94ec53faaaa",
+    "reports/m8/stage2a/m8_stage2a_repro_04/calibration.json": "ba1bbb9ef278ec532525390881ec2550cec4ff82c847033a4937df435a3f95eb",
+    "reports/m8/stage2a/m8_stage2a_repro_04/validation_selection.json": "9e92f282a65a40017494998ff838bf9432bcf250ce89d6b2f4da3abaa9cac842",
+    "src/detection/gps_only.py": "1a22ce038fac4134792e1b241001646cf3fddd3fbadf75302d69fccef84e9f1f",
+    "src/detection/m8_detector.py": "65c4323e40328f0f1f0493a5a0c9afebc420b1cfdede067cb424f8a38d36ba7d"
+  },
+  "tuning_on_m10": false,
+  "calibration_trips": 6,
+  "selection_criterion": "predeclared normal FPR <=5%; tie-break by event detection",
+  "threshold_variant": "Stage 2A paired M5 subset; not original single-trip M5 thresholds",
+  "m8_implementation_semantics": "hits>=k sets/refreshes alarm; otherwise active alarm increments counter regardless of raw hit; clear at 3 such fixes"
+}

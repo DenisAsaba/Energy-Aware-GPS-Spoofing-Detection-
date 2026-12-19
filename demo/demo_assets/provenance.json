@@ -1,0 +1,17 @@
+{
+  "case": "heavy__m10_route_01",
+  "coordinates": "SUMO local x/y meters; not longitude/latitude",
+  "simulation_seed": 10001,
+  "traffic_seed": 10202,
+  "gps_seed": 2703400629,
+  "source_hashes": {
+    "reports/m10/phase2/m10_phase2_smoke_20261114_002/heavy/m10_route_01/battery.xml": "d715dedf78f6f3774b0efebf5c5e663fea88d3037121a40df0fc2ee8c690196d",
+    "reports/m10/phase2/m10_phase2_smoke_20261114_002/heavy/m10_route_01/telemetry.csv": "118b2dca028e314640d06ed62094f9f65eea702994f9f9280a37d77d9ea3f80b",
+    "reports/m10/phase2/m10_phase2_smoke_20261114_002/heavy/m10_route_01/summary.json": "c5bba05a8d3ccc01e2518cfbe7c9f3a72102db8e60f0844f8e62b29af8341eaa",
+    "reports/m10/phase2/m10_phase2_smoke_20261114_002/heavy/traffic.rou.xml": "7ac6273a2521b54cf247b8a7e3dacf266d2a44f0e33a691f415c2be98d771f6b",
+    "sumo/m10/m10.net.xml": "69b0dbb600d703e9d6d8430b30c4d01a5b8393a48032472d767eca5bec1efbbb"
+  },
+  "truth_clock": "native battery output t; matching telemetry time is t + step_s",
+  "battery_terminal_gap_s": 1.0,
+  "new_simulations": 0
+}
