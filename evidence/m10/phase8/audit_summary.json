@@ -1,0 +1,37 @@
+{
+  "cases": 4,
+  "case_arm_results": 18,
+  "paired_effects": 10,
+  "simulation_count": 19,
+  "all_arrived": true,
+  "all_battery_gaps_one_second": true,
+  "smoke_passed": true,
+  "four_original_composite_matches_preserved": true,
+  "negative_and_neutral_results_retained": true,
+  "thresholds_or_parameters_tuned": false,
+  "fixed_observation_replay": true,
+  "closed_loop_generalization": false,
+  "schedule_control_eligibility": [
+    {
+      "case_id": "62004_light_jump_protected_M8",
+      "included": false,
+      "reason": "Original protection schedule is censored while active"
+    },
+    {
+      "case_id": "62004_heavy_drift_protected_M8",
+      "included": true,
+      "reason": ""
+    },
+    {
+      "case_id": "62004_heavy_map_valid_protected_M5",
+      "included": false,
+      "reason": "Original protection schedule is censored while active"
+    },
+    {
+      "case_id": "62004_heavy_map_valid_protected_M8",
+      "included": true,
+      "reason": ""
+    }
+  ],
+  "scheduled_hold_controls_included": 2
+}

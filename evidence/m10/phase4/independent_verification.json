@@ -1,0 +1,8 @@
+{
+  "detector_cases_checked": 300,
+  "real_data_causal_prefix_checks": 2700,
+  "source_files_unchanged": 764,
+  "label_copies_byte_identical": true,
+  "serialized_alignment_and_confusions_verified": true,
+  "failures": []
+}

@@ -1,0 +1,20 @@
+{
+  "coefficients": {
+    "remaining_km": 21.82580237617879,
+    "aero_km": 0.0,
+    "signal_count": 6.653020081709315,
+    "travel_hours": 1866.8850272515836
+  },
+  "training_rows": 30,
+  "training_rmse_wh": 11.192289299508227,
+  "design_rank": 4,
+  "feature_count": 4,
+  "feature_units": {
+    "remaining_km": "km",
+    "aero_km": "km*(speed/10mps)^2",
+    "signal_count": "count",
+    "travel_hours": "hours"
+  },
+  "target": "Emitted-state net battery Wh remaining after training GPS decision fix",
+  "method": "Nonnegative least squares; all 16 active subsets, no test data"
+}

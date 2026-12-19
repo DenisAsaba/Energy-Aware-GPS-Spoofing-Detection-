@@ -1,0 +1,17 @@
+{
+  "model_sha256": "d9fdca5f8ea801381d7a382ff800228c0a39e8b1761dd5e27afedd87842de4f9",
+  "settings_sha256": "e9a88a04126c71207798910615dc162a9e64f237719e08fceaaa37f2ca1d75ce",
+  "training_simulation_seeds": [
+    51001
+  ],
+  "validation_simulation_seeds": [
+    51002
+  ],
+  "test_simulation_seeds": [
+    51003,
+    51004
+  ],
+  "test_evaluated_at_freeze": false,
+  "validation_evaluated_at_freeze": false,
+  "training_only_fit": true
+}
