@@ -15,7 +15,8 @@ case = {
 }
 
 traffic = ROOT / "reports/m10/phase6/m10_gui_demo_01/traffic/62001_no_traffic/traffic.rou.xml"
-out = ROOT / "reports/m10/phase6/m10_gui_direct_07"
+from datetime import datetime
+out = ROOT / f"reports/m10/phase6/m10_gui_{datetime.now():%Y%m%d_%H%M%S_%f}"
 
 assert traffic.is_file(), "Traffic file missing"
 assert not out.exists(), "Output folder already exists"
